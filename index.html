@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>ระบบจัดการข้อมูลนักศึกษา</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-card">
+            <h2 id="formTitle">เพิ่มข้อมูลนักศึกษา</h2>
+
+            <form id="studentForm">
+                <input type="hidden" id="studentId">
+
+                <label for="studentCode">รหัสนักศึกษา</label>
+                <input type="text" id="studentCode"
+                    placeholder="กรอกรหัสนักศึกษา" required>
+
+                <label for="studentName">ชื่อ-นามสกุล</label>
+                <input type="text" id="studentName"
+                    placeholder="กรอกชื่อ-นามสกุล" required>
+
+                <label for="studentMajor">สาขาวิชา</label>
+                <input type="text" id="studentMajor"
+                    placeholder="กรอกสาขาวิชา" required>
+
+                <button type="submit" id="submitButton">
+                    เพิ่มข้อมูล
+                </button>
+
+                <button type="button" id="cancelButton"
+                    class="cancel" hidden>
+                    ยกเลิกการแก้ไข
+                </button>
+            </form>
+        </section>
+
+        <section class="table-card">
+            <h2>ข้อมูลนักศึกษา</h2>
+
+            <p id="studentCount">จำนวนนักศึกษา: 0 คน</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>รหัสนักศึกษา</th>
+                            <th>ชื่อ-นามสกุล</th>
+                            <th>สาขาวิชา</th>
+                            <th>จัดการ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentList"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
